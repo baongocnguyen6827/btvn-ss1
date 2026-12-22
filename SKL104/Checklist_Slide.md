@@ -1,0 +1,28 @@
+# Bảng Tự Kiểm Chuẩn Thiết Kế Slide (SaveBite Pitch Deck)
+
+- **Dự án**: **SaveBite** — Nền tảng kết nối "Túi Bất Ngờ" thực phẩm dư cuối ngày (Mô hình B2B2C FoodTech, số liệu giả định phục vụ mục đích học thuật).
+- **Tệp sản phẩm**: `Startup_Pitch_Deck.pptx` & `Startup_Pitch_Deck.pdf` (Tỷ lệ 16:9 — `13.333 × 7.5 in`, 7 slides theo mạch kể chuyện SCQA).
+- **Hệ thống nhận diện đồng bộ**:
+  - **Bảng 3 màu chủ đạo**: Nền `#F8FAFC`, Xanh Navy đậm `#0F172A`, Cam điểm nhấn `#F97316` (kèm bề mặt thẻ trắng `#FFFFFF` và sắc độ trung tính suy xuất từ Navy).
+  - **Phông chữ thống nhất**: `Roboto` (100% phần tử văn bản trong PPTX).
+  - **Cỡ chữ kiểm định tự động**: Tiêu đề `28pt–36pt` (in đậm), toàn bộ nội dung phụ/bảng/nhãn biểu đồ `≥ 18pt` (nhỏ nhất toàn bộ bài là `18pt`).
+- **Kiểm định chống đè chữ**: Gộp tiêu đề & nội dung mỗi thẻ vào chung 1 `text_frame` duy nhất; kiểm định hình học đạt **0 giao cắt (0 overlaps)** và **0 nguy cơ tràn khung khi thay thế bằng font Arial rộng hơn**.
+
+## Đối Chiếu Chi Tiết Từng Slide (Slide 1 – Slide 7)
+
+| Slide | Vai trò SCQA & Tiêu đề hành động (Action Title) | 1. Rõ thông điệp (Action Title + 1 Slide – 1 Ý) | 2. Trực quan hóa (Sơ đồ / Biểu đồ / Bảng) | 3. Khoảng trắng thở (30–40% + ≥28pt/18pt + 3 màu) | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Slide 1** | **Cover & Value Prop**<br>*SAVEBITE: Biến thực phẩm dư cuối ngày thành giá trị xanh* | **Đạt.** Khẳng định ngay giá trị cốt lõi (giảm 50–70%, sinh lời cho quán & tiết kiệm cho khách); tập trung duy nhất vào định vị sản phẩm. | **Đạt.** Bố cục khối thương hiệu Navy nổi bật con số `50–70%` kết hợp 3 thẻ trụ cột giá trị ngắn gọn thay cho đoạn văn giới thiệu. | **Đạt.** ~40% khoảng trắng `#F8FAFC`; tiêu đề `36pt Bold`, nội dung phụ `18pt–24pt`; đúng 3 màu `#F8FAFC`, `#0F172A`, `#F97316`. | **Đạt chuẩn** |
+| **Slide 2** | **Situation (Bối cảnh)**<br>*F&B đô thị tăng trưởng mạnh cùng làn sóng tiêu dùng xanh* | **Đạt.** Action Title là câu kết luận rõ ràng trên 1 dòng; truyền tải đúng 1 luận điểm về bối cảnh thuận lợi của thị trường. | **Đạt.** Biểu đồ cột tăng trưởng điểm bán F&B (2022–2026F) bằng `matplotlib` kết hợp 3 thẻ chỉ số xu hướng (`+11%/năm`, `74% Gen Z`, `85% SME`). | **Đạt.** ~38% khoảng trắng; tiêu đề `28pt Bold`, nhãn biểu đồ và thẻ `18pt–26pt`; sạch trục thừa, đúng 3 màu chủ đạo. | **Đạt chuẩn** |
+| **Slide 3** | **Complication (Vấn đề)**<br>*Mỗi quán F&B mất 15–20 triệu/tháng vì thực phẩm dư bị hủy* | **Đạt.** Tiêu đề định lượng trực diện nỗi đau tổn thất hàng tháng của SME F&B; giữ trọng tâm duy nhất vào mức độ nghiêm trọng của vấn đề. | **Đạt.** Biểu đồ thanh ngang so sánh tỷ lệ thực phẩm còn hạn phải hủy theo 4 nhóm cửa hàng (Bakery `24%`, Buffet `21%`) + 2 thẻ tổn thất định lượng (`8,8 triệu tấn`, `18% biên lãi`). | **Đạt.** ~36% khoảng trắng; tiêu đề `28pt Bold`, chữ phụ & nhãn trục `18pt–19pt`; điểm nhấn Cam chỉ dùng cho nhóm tổn thất cao nhất (`≥ 20%`). | **Đạt chuẩn** |
+| **Slide 4** | **Question → Answer (Giải pháp)**<br>*SaveBite vận hành sàn "Túi Bất Ngờ", thu hoa hồng 18%* | **Đạt.** Câu kết luận nêu trực tiếp cơ chế vận hành và cách kiếm tiền; cô đọng 1 thông điệp giải pháp & mô hình kinh doanh. | **Đạt.** Loại bỏ hoàn toàn gạch đầu dòng dài; dùng sơ đồ khối quy trình 4 bước có mũi tên định hướng (01→04) kết hợp dải Lean Business Model 3 cột bên dưới. | **Đạt.** ~35% khoảng trắng; tiêu đề `28pt Bold`, toàn bộ nhãn khối `18pt–20pt`; căn lưới đều, đúng 3 màu chủ đạo. | **Đạt chuẩn** |
+| **Slide 5** | **Roadmap (Lộ trình)**<br>*Lộ trình 12 tháng: từ 50 quán thí điểm đến hòa vốn* | **Đạt.** Tiêu đề kết luận tóm gọn mục tiêu đầu–cuối trong 12 tháng; tập trung duy nhất vào kế hoạch triển khai theo thời gian. | **Đạt.** Trục dòng thời gian (Timeline) ngang trực quan với 3 nút mốc tròn (1–2–3) tương ứng 3 thẻ giai đoạn (MVP → PMF → Scale), nhấn mạnh giai đoạn hòa vốn bằng thẻ Navy. | **Đạt.** ~40% khoảng trắng thoáng quanh trục timeline; tiêu đề `28pt Bold`, nội dung thẻ `18pt–21pt`; nhất quán 3 màu. | **Đạt chuẩn** |
+| **Slide 6** | **KPIs & Startup Lessons**<br>*Hòa vốn sau 11 tháng nhờ mật độ cao và 0đ giao hàng* | **Đạt.** Action Title nêu rõ kết quả tài chính và 2 động lực cốt lõi; giữ mạch rõ ràng giữa hiệu quả đo lường và bài học thực chiến. | **Đạt.** Kết hợp 3 thẻ KPI nổi bật (`45.000+`, `35%`, `1,2 tỷ đ`) ở trên và bảng ma trận phân loại 3×3 (Kinh tế / Xã hội & Xanh / Vận hành) ở dưới, mỗi ô gọn 1 dòng. | **Đạt.** ~34% khoảng trắng; tiêu đề `28pt Bold`, toàn bộ ô bảng & KPI `18pt–32pt`; tương phản cao, đúng bảng 3 màu. | **Đạt chuẩn** |
+| **Slide 7** | **Closing & CTA**<br>*Cùng SaveBite biến lãng phí thực phẩm thành giá trị bền vững* | **Đạt.** Tiêu đề mang tính truyền cảm hứng và chốt thông điệp hành động; tách bạch lời cảm ơn và lời kêu gọi cụ thể cho 2 nhóm đối tượng. | **Đạt.** Bố cục 2 cột tối giản: cột trái 2 thẻ hành động đánh số (`01` Đối tác F&B, `02` Nhà đầu tư/Cố vấn), cột phải thẻ Navy cảm ơn kèm nút CTA màu Cam nổi bật. | **Đạt.** ~42% khoảng trắng thoáng mắt; tiêu đề `28pt Bold`, nội dung phụ `18pt–26pt`; không chồng chéo, đúng 3 màu chủ đạo. | **Đạt chuẩn** |
+
+## Tóm Tắt Kết Quả Kiểm Định Tự Động & Thị Giác
+- **Kích thước trang chiếu**: `13.333 × 7.500 in` (chuẩn 16:9 Widescreen).
+- **Tổng số trang**: `7 slides` (khớp yêu cầu 7–8 trang theo SCQA).
+- **Tính đồng bộ phông chữ**: `100% Roboto` trên toàn bộ tệp `.pptx`.
+- **Kiểm định cỡ chữ tối thiểu**: `min = 18pt`, tiêu đề `≥ 28pt Bold` (không có chữ nhỏ hơn 18pt trên toàn bộ 7 slide).
+- **Kiểm định hiển thị thực tế**: Đã xuất PDF và render 7 ảnh PNG độ phân giải `1920×1080` bằng PowerPoint để rà soát trực tiếp, xác nhận **0 lỗi tràn khung, 0 lỗi chồng chữ, 0 lỗi rớt từ đơn lẻ ở tiêu đề**.
